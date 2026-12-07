@@ -29,7 +29,7 @@ Para ejercicios con suficiente estructura:
 ## Flujo de trabajo
 
 Para cada ejercicio:
-1. Crear rama desde `main` del fork (no del upstream): `git checkout main && git checkout -b <rama-ejercicio>`
+1. Crear rama desde `upstream/main`: `git fetch upstream && git checkout -b <rama-ejercicio> upstream/main`
 2. Añadir solo el archivo del ejercicio
 3. Commit y push
 4. PR al upstream (mouredev/roadmap-retos-programacion)
